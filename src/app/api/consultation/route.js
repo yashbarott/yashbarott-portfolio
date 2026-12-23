@@ -17,10 +17,6 @@ export async function POST(request) {
     const body = await request.json();
     const answers = body?.answers && typeof body.answers === "object" ? body.answers : {};
     if (requiredFields.some((field) => typeof answers[field] !== "string" || !answers[field].trim())) return NextResponse.json({ error: "Please complete the required project details." }, { status: 400 });
-    if (process.env.OPENAI_API_KEY) {
-      const response = await fetch("https://api.openai.com/v1/chat/completions", { method: "POST", headers: { "Content-Type": "application/json", Authorization: `Bearer ${process.env.OPENAI_API_KEY}` }, body: JSON.stringify({ model: process.env.OPENAI_MODEL || "gpt-4o-mini", temperature: 0.3, response_format: { type: "json_object" }, messages: [{ role: "system", content: "You are a senior digital consultant. Return valid JSON with title, overview, goal, audience, solution, technology, features (array), recommendations (array), complexity, timeline, budget, and openQuestions (array). Never invent confirmed requirements; label uncertainty in openQuestions." }, { role: "user", content: JSON.stringify(answers) }] }) });
-      if (response.ok) { const result = await response.json(); return NextResponse.json({ brief: JSON.parse(result.choices?.[0]?.message?.content || "{}") }); }
-    }
     return NextResponse.json({ brief: fallbackBrief(answers) });
   } catch { return NextResponse.json({ error: "Unable to prepare the brief right now." }, { status: 500 }); }
 }

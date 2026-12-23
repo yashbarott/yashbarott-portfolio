@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef } from "react";
+import { useRef } from "react";
 import gsap from "gsap";
 import ScrollTrigger from "gsap/ScrollTrigger";
 import { Sparkles, ArrowUpRight } from "lucide-react";
@@ -12,30 +12,93 @@ if (typeof window !== "undefined") {
 const projects = [
   {
     id: 1,
-    title1: "High-Converting",
-    title2: "E-commerce",
-    tags: ["Shopify", "UI/UX", "Speed Optimization", "Conversion"],
-    desc: "At Yash Barot, we recognize that effective e-commerce goes beyond simply listing products. It involves understanding target audiences, crafting compelling user flows, and improving the sustainable growth of an online storefront.",
-    bgImage: "url('https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&q=80&w=2000')",
-    link: "mailto:yashb0227@gmail.com"
+    title1: "Merge",
+    title2: "Agency M&A",
+    tags: ["WordPress", "Corporate", "Lead Generation"],
+    desc: "A bold, conversion-focused website for an M&A advisory firm helping ambitious agency owners buy and sell businesses.",
+    bgImage: "url('/work/gomerge.jpg')",
+    link: "https://gomerge.com/"
   },
   {
     id: 2,
-    title1: "Corporate",
-    title2: "Identities",
-    tags: ["WordPress", "Elementor", "SEO", "Branding"],
-    desc: "We build scalable, high-performing corporate websites that establish trust and authority. Every pixel is optimized to ensure a seamless experience that reflects your brand's core values.",
-    bgImage: "url('https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&q=80&w=2000')",
-    link: "mailto:yashb0227@gmail.com"
+    title1: "TvisTech",
+    title2: "Digital Agency",
+    tags: ["Web Development", "UI/UX", "Technology"],
+    desc: "A modern technology agency experience built around immersive visuals, clear services, and an energetic digital identity.",
+    bgImage: "url('/work/tvistech.jpg')",
+    link: "https://www.tvistech.com/"
   },
   {
     id: 3,
-    title1: "Creative",
-    title2: "Portfolios",
-    tags: ["Frontend", "GSAP", "Tailwind", "React"],
-    desc: "Standing out requires more than just a template. We craft bespoke digital experiences with immersive animations and layout strategies that captivate visitors from the first second.",
-    bgImage: "url('https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&q=80&w=2000')",
-    link: "mailto:yashb0227@gmail.com"
+    title1: "BobaTbot",
+    title2: "Restaurant",
+    tags: ["Food & Beverage", "Branding", "Ordering"],
+    desc: "A playful boba and restaurant website that combines a distinctive visual identity with a simple menu and ordering journey.",
+    bgImage: "url('/work/bobatbot.jpg')",
+    link: "https://bobatbot.com/"
+  },
+  {
+    id: 4,
+    title1: "Brantley",
+    title2: "Marketing Agency",
+    tags: ["B2B", "Marketing", "Architecture"],
+    desc: "A polished agency website showcasing full-service marketing expertise for architecture, engineering, and construction businesses.",
+    bgImage: "url('/work/brantleyagency.jpg')",
+    link: "https://brantleyagency.com/"
+  },
+  {
+    id: 5,
+    title1: "One2Ten",
+    title2: "Data Solutions",
+    tags: ["SaaS", "Research", "Data"],
+    desc: "A clean B2B data and research platform designed to communicate insights, software solutions, and customer value.",
+    bgImage: "url('/work/one2ten.jpg')",
+    link: "https://one2ten.com/"
+  },
+  {
+    id: 6,
+    title1: "Tabulate",
+    title2: "Business Valuation",
+    tags: ["Fintech", "SaaS", "Lead Generation"],
+    desc: "A friendly, confident valuation platform that turns complex financial analysis into a clear and accessible experience.",
+    bgImage: "url('/work/teamtabulate.jpg')",
+    link: "https://teamtabulate.com/"
+  },
+  {
+    id: 7,
+    title1: "Aisle 3",
+    title2: "Vietnamese Bar",
+    tags: ["Hospitality", "Branding", "Reservations"],
+    desc: "An atmospheric restaurant and cocktail bar experience with strong cultural character and a welcoming hospitality focus.",
+    bgImage: "url('/work/aisle3bar.jpg')",
+    link: "https://aisle3bar.ca/"
+  },
+  {
+    id: 8,
+    title1: "The Lice",
+    title2: "Solution",
+    tags: ["Healthcare", "Local Service", "Booking"],
+    desc: "A compassionate local service website focused on education, trust, and an easy path to professional lice removal help.",
+    bgImage: "url('/work/thelicesolutions.jpg')",
+    link: "https://thelicesolutions.com/"
+  },
+  {
+    id: 9,
+    title1: "Texan",
+    title2: "Roof Works",
+    tags: ["Construction", "Local SEO", "Lead Generation"],
+    desc: "A high-impact roofing website built for local credibility, detailed service discovery, and qualified inspection requests.",
+    bgImage: "url('/work/texanroofworks.jpg')",
+    link: "https://texanroofworks.com/"
+  },
+  {
+    id: 10,
+    title1: "United Swift",
+    title2: "Group",
+    tags: ["Corporate", "Infrastructure", "Industry"],
+    desc: "A global, corporate digital presence for an integrated industrial group spanning infrastructure, energy, and development.",
+    bgImage: "url('/work/unitedswiftgroup.jpg')",
+    link: "https://www.unitedswiftgroup.com/"
   }
 ];
 
@@ -60,8 +123,8 @@ export default function Work() {
                 key={project.id}
                 className="project-card sticky top-0 w-full rounded-[40px] overflow-hidden flex flex-col justify-end shadow-2xl border border-white/10"
                 style={{
-                  height: "80vh",
-                  top: `calc(10vh + ${index * 40}px)`,
+                  height: "72vh",
+                  top: `calc(8vh + ${index * 24}px)`,
                   // Overlay gradient to make text readable over the background image
                   backgroundImage: `linear-gradient(to top, rgba(10,10,10,0.95) 0%, rgba(10,10,10,0.7) 50%, rgba(10,10,10,0.4) 100%), ${project.bgImage}`,
                   backgroundSize: "cover",
