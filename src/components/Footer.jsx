@@ -50,13 +50,6 @@ export default function Footer() {
             </span>
             <div className="absolute inset-0 bg-red-fire translate-y-[100%] transition-transform duration-500 group-hover:translate-y-0" />
           </a>
-          <a
-            href="/Yash-Barot.pdf"
-            download
-            className="interactive rounded-full border border-red-fire bg-transparent text-red-fire px-[clamp(2rem,4vw,3rem)] py-[clamp(1rem,2vw,1.5rem)] font-bold text-[clamp(1rem,2vw,1.25rem)] tracking-wide transition duration-300 hover:bg-red-fire hover:text-black"
-          >
-            Download PDF
-          </a>
         </div>
 
         <div className="w-full flex flex-col md:flex-row justify-between items-center pt-8 border-t border-white/10 gap-6">

@@ -114,6 +114,9 @@ export default function Work() {
             Selected Work
           </p>
           <h2 className="font-head text-[clamp(2.5rem,6vw,4.5rem)] font-bold text-white mb-2">Featured Projects</h2>
+          <p className="text-sm font-bold uppercase tracking-[0.16em] text-red-fire">
+            I built these websites while working at tviStech.
+          </p>
         </div>
 
         <div className="relative w-full flex flex-col items-center pb-10">
@@ -126,7 +129,7 @@ export default function Work() {
                   height: "72vh",
                   top: `calc(8vh + ${index * 24}px)`,
                   // Overlay gradient to make text readable over the background image
-                  backgroundImage: `linear-gradient(to top, rgba(10,10,10,0.95) 0%, rgba(10,10,10,0.7) 50%, rgba(10,10,10,0.4) 100%), ${project.bgImage}`,
+                  backgroundImage: `linear-gradient(to top, rgba(10,10,10,0.98) 0%, rgba(10,10,10,0.86) 45%, rgba(10,10,10,0.62) 100%), ${project.bgImage}`,
                   backgroundSize: "cover",
                   backgroundPosition: "center",
                   zIndex: index,
@@ -150,7 +153,7 @@ export default function Work() {
 
                     <div className="flex gap-4 items-start">
                       <Sparkles className="w-8 h-8 text-white opacity-80 flex-shrink-0 mt-1" />
-                      <p className="text-gray-300 text-[clamp(1rem,2vw,1.25rem)] leading-relaxed max-w-2xl">
+                      <p className="text-white text-[clamp(1rem,2vw,1.25rem)] leading-relaxed max-w-2xl">
                         {project.desc}
                       </p>
                     </div>
